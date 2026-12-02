@@ -11,4 +11,29 @@ Vite DevTools not used to maintain simplicity: Vite DevTools is an optional deve
  2. Processes your code: Turns TypeScript and JSX (from React) into browser-compatible JavaScript
  3. Hot Module Replacement: If changes were made in code, then Vite allows web app to update immediately without requiring you to manually refresh page in most cases, known as Hot Module Replacement
 
- After Vite was set up, it made an entire folder and everything in it called frontend
+ After Vite was set up, it made an entire folder and everything in it called frontend.
+
+TypeScript vs. TSX
+1. .ts files
+
+These contain regular TypeScript code:
+function addNumbers(a: number, b: number): number {
+    return a + b;
+}
+
+const result = addNumbers(5, 10);
+
+
+2. .tsx files
+
+These allow you to combine TypeScript with HTML-like syntax called JSX:
+function App() {
+    const name: string = "John";
+
+    return (
+        <div>
+            <h1>Hello, {name}!</h1>
+            <p>Welcome to my application.</p>
+        </div>
+    );
+}
