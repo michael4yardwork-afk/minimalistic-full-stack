@@ -1,4 +1,4 @@
-This project is a hyper-minimalistic full-stack web application designed to be used for learning purposes.
+This project is a hyper-minimalistic full-stack web application designed to be used for learning purposes, or having a pre-made base for developers
 
 React + Typescript frontend using Vite
 
