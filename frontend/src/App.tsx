@@ -1,8 +1,8 @@
 function App() {
   return (
     <div>
-      <h1>Minimalistic User Directory</h1>
-      <p>Welcome to our first full-stack application!</p>
+      <h1>Minimalistic Full Stack Web App</h1>
+      <p>Welcome!</p>
     </div>
   )
 }
